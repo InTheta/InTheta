@@ -34,7 +34,7 @@ I added a durable per-issue token ledger in my Symphony fork so usage totals can
 
 <img src="./assets/ohnode-acm.svg" width="48" height="48" alt="Ohnode ACM receipt mark">
 
-[Ohnode ACM](https://github.com/InTheta/agent-capability-middleware) is an Apache-2.0 SDK for developers building agents that consume paid APIs. A human grants permission for a specific x402 resource. The agent requests the purchase through a protected gateway, which holds the payment key and returns a receipt. Try the [no-wallet developer preview](https://github.com/InTheta/agent-capability-middleware/blob/main/docs/test-acm.md).
+[Ohnode ACM](https://github.com/InTheta/agent-capability-middleware) is an Apache-2.0 SDK for agents that consume paid APIs. A human operator issues a scoped grant for an exact x402 resource. The agent requests the purchase through a protected Base Sepolia gateway, which holds the payment key and returns a receipt. Try the [synthetic MCP demo](https://github.com/InTheta/agent-capability-middleware/blob/main/docs/mcp-stdio.md) with one BTC market-risk tool, a mock receipt and no wallet or payment.
 
 ### Explore the code
 
