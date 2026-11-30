@@ -30,12 +30,17 @@ I also added opt-in validation for explicit MCP launch options. For example, a C
 
 I added a durable per-issue token ledger in my Symphony fork so usage totals can survive an orchestrator restart. The change includes ledger and orchestrator status tests. [Implementation and tests](https://github.com/InTheta/symphony/commit/46b7b9120beb648b78629fa75bab02a516e1c189) · [Token accounting design](https://github.com/InTheta/symphony/blob/46b7b9120beb648b78629fa75bab02a516e1c189/elixir/docs/token_accounting.md)
 
+### Ohnode ACM
+
+<img src="./assets/ohnode-acm.svg" width="48" height="48" alt="Ohnode ACM receipt mark">
+
+[Ohnode ACM](https://github.com/InTheta/agent-capability-middleware) is an Apache-2.0 SDK for developers building agents that consume paid APIs. A human grants permission for a specific x402 resource. The agent requests the purchase through a protected gateway, which holds the payment key and returns a receipt. Try the [no-wallet developer preview](https://github.com/InTheta/agent-capability-middleware/blob/main/docs/test-acm.md).
+
 ### Explore the code
 
 | If you're interested in… | Start here |
 | --- | --- |
 | **Market data and trading integrations** | [Omni Universe SDKs](https://github.com/InTheta/omni-universe-sdks) has public SDKs, market-data examples and guarded trading agent examples. |
-| **Agent permissions and payments** | [Agent Capability Middleware](https://github.com/InTheta/agent-capability-middleware) includes an SDK and reference profiles for user-controlled tool permissions, private context and x402 payment policies. |
 | **Onchain strategy vaults** | [HL Vault SDK](https://github.com/InTheta/hl-vault-sdk) is a TypeScript SDK for Hyperliquid, HIP-3 and HIP-4 strategy vaults. |
 
 ### Options research on Substack
