@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="528" viewBox="0 0 900 528" font-family="DejaVu Sans,Arial,sans-serif">
+<title>IBKR ETFs · cumulative net return and drawdown · 22 Oct – 20 Nov 2026</title>
+<rect width="900" height="528" rx="16" fill="#101825"/>
+<text x="25" y="36" font-size="25" fill="#f2f6ff" font-weight="700" text-anchor="start">IBKR ETFs</text>
+<text x="871" y="35" font-size="19" fill="#c0cede" font-weight="400" text-anchor="end">22 Oct – 20 Nov 2026</text>
+<path d="M24.0 54.0L876.0 54.0" stroke="#2b3b50" stroke-width="1" />
+<path d="M26.0 82.0L62.0 82.0" stroke="#55e3c1" stroke-width="4" />
+<text x="73" y="89" font-size="19" fill="#55e3c1" font-weight="700" text-anchor="start">Fixed stat-arb  −1.49%</text>
+<path d="M362.0 82.0L398.0 82.0" stroke="#b4a1ff" stroke-width="4" />
+<text x="409" y="89" font-size="19" fill="#b4a1ff" font-weight="700" text-anchor="start">PPO  −0.14%</text>
+<path d="M627.0 82.0L663.0 82.0" stroke="#fda879" stroke-width="4" stroke-dasharray="7 5"/>
+<text x="674" y="89" font-size="19" fill="#fda879" font-weight="700" text-anchor="start">Hold  −0.15%</text>
+<text x="25" y="122" font-size="18" fill="#f2f6ff" font-weight="700" text-anchor="start">Cumulative net return</text>
+<path d="M85.0 137.0L85.0 302.0" stroke="#2b3b50" stroke-width="1" />
+<path d="M245.5 137.0L245.5 302.0" stroke="#2b3b50" stroke-width="1" />
+<path d="M407.1 137.0L407.1 302.0" stroke="#2b3b50" stroke-width="1" />
+<path d="M567.6 137.0L567.6 302.0" stroke="#2b3b50" stroke-width="1" />
+<path d="M674.6 137.0L674.6 302.0" stroke="#2b3b50" stroke-width="1" />
+<path d="M868.0 137.0L868.0 302.0" stroke="#2b3b50" stroke-width="1" />
+<path d="M85.0 155.3L868.0 155.3" stroke="#61748a" stroke-width="1" />
+<text x="73" y="160.33333333333334" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">0%</text>
+<path d="M85.0 201.2L868.0 201.2" stroke="#2b3b50" stroke-width="1" />
+<text x="73" y="206.16666666666666" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">−0.5%</text>
+<path d="M85.0 247.0L868.0 247.0" stroke="#2b3b50" stroke-width="1" />
+<text x="73" y="252.0" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">−1%</text>
+<path d="M85.0 292.8L868.0 292.8" stroke="#2b3b50" stroke-width="1" />
+<text x="73" y="297.83333333333337" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">−1.5%</text>
+<polyline points="85.0,155.3 111.8,171.6 192.0,180.2 218.8,185.8 245.5,186.9 272.3,209.1 299.0,206.3 380.4,210.9 407.1,224.2 433.9,200.2 460.6,213.7 487.4,198.3 567.6,215.5 594.4,213.0 621.1,210.0 647.9,217.0 674.6,216.9 754.9,228.2 781.6,228.2 808.4,247.3 835.1,272.1 861.9,286.1 868.0,292.0" stroke="#55e3c1" fill="none" stroke-linejoin="round" stroke-width="2.6" />
+<polyline points="85.0,155.3 111.8,171.6 192.0,185.6 218.8,193.4 245.5,194.8 272.3,223.0 299.0,222.3 380.4,224.5 407.1,206.5 433.9,205.2 460.6,197.7 487.4,178.6 567.6,172.1 594.4,167.8 621.1,164.7 647.9,165.1 674.6,159.7 754.9,151.3 781.6,151.8 808.4,150.0 835.1,151.8 861.9,161.1 868.0,167.8" stroke="#b4a1ff" fill="none" stroke-linejoin="round" stroke-width="4.5" />
+<polyline points="85.0,155.3 111.8,171.3 192.0,185.1 218.8,192.3 245.5,193.7 272.3,220.5 299.0,220.6 380.4,223.5 407.1,205.7 433.9,204.1 460.6,195.8 487.4,177.5 567.6,171.2 594.4,167.0 621.1,164.7 647.9,165.4 674.6,159.7 754.9,151.0 781.6,151.4 808.4,150.0 835.1,153.2 861.9,162.4 868.0,169.1" stroke="#fda879" fill="none" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="7 5"/>
+<text x="25" y="345" font-size="18" fill="#f2f6ff" font-weight="700" text-anchor="start">Drawdown from peak</text>
+<text x="870" y="345" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">Max   /   Fixed stat-arb 1.52%     PPO 0.75%     Hold 0.74%</text>
+<path d="M85.0 360.0L85.0 453.0" stroke="#2b3b50" stroke-width="1" />
+<text x="85.0" y="480" font-size="16" fill="#c0cede" font-weight="400" text-anchor="middle">22 Oct</text>
+<path d="M245.5 360.0L245.5 453.0" stroke="#2b3b50" stroke-width="1" />
+<text x="245.50106761565837" y="480" font-size="16" fill="#c0cede" font-weight="400" text-anchor="middle">28 Oct</text>
+<path d="M407.1 360.0L407.1 453.0" stroke="#2b3b50" stroke-width="1" />
+<text x="407.1167259786477" y="480" font-size="16" fill="#c0cede" font-weight="400" text-anchor="middle">3 Nov</text>
+<path d="M567.6 360.0L567.6 453.0" stroke="#2b3b50" stroke-width="1" />
+<text x="567.617793594306" y="480" font-size="16" fill="#c0cede" font-weight="400" text-anchor="middle">9 Nov</text>
+<path d="M674.6 360.0L674.6 453.0" stroke="#2b3b50" stroke-width="1" />
+<text x="674.6185053380783" y="480" font-size="16" fill="#c0cede" font-weight="400" text-anchor="middle">13 Nov</text>
+<path d="M868.0 360.0L868.0 453.0" stroke="#2b3b50" stroke-width="1" />
+<text x="868.0" y="480" font-size="16" fill="#c0cede" font-weight="400" text-anchor="middle">20 Nov</text>
+<path d="M85.0 360.0L868.0 360.0" stroke="#61748a" stroke-width="1" />
+<text x="73" y="365.0" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">0%</text>
+<path d="M85.0 403.6L868.0 403.6" stroke="#2b3b50" stroke-width="1" />
+<text x="73" y="408.59375" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">−0.75%</text>
+<path d="M85.0 447.2L868.0 447.2" stroke="#2b3b50" stroke-width="1" />
+<text x="73" y="452.1875" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">−1.5%</text>
+<polyline points="85.0,360.0 111.8,370.3 192.0,375.8 218.8,379.3 245.5,380.0 272.3,394.1 299.0,392.3 380.4,395.2 407.1,403.7 433.9,388.5 460.6,397.0 487.4,387.3 567.6,398.2 594.4,396.6 621.1,394.7 647.9,399.1 674.6,399.0 754.9,406.2 781.6,406.2 808.4,418.3 835.1,434.1 861.9,442.9 868.0,446.7" stroke="#55e3c1" fill="none" stroke-linejoin="round" stroke-width="2.6" />
+<polyline points="85.0,360.0 111.8,370.3 192.0,379.2 218.8,384.1 245.5,385.0 272.3,402.9 299.0,402.5 380.4,403.9 407.1,392.4 433.9,391.6 460.6,386.8 487.4,374.7 567.6,370.6 594.4,367.9 621.1,366.0 647.9,366.2 674.6,362.8 754.9,360.0 781.6,360.3 808.4,361.5 835.1,362.6 861.9,368.5 868.0,372.7" stroke="#b4a1ff" fill="none" stroke-linejoin="round" stroke-width="4.5" />
+<polyline points="85.0,360.0 111.8,370.1 192.0,378.8 218.8,383.4 245.5,384.3 272.3,401.3 299.0,401.4 380.4,403.2 407.1,391.9 433.9,390.9 460.6,385.7 487.4,374.1 567.6,370.1 594.4,367.4 621.1,365.9 647.9,366.4 674.6,362.7 754.9,360.0 781.6,360.3 808.4,361.6 835.1,363.6 861.9,369.5 868.0,373.7" stroke="#fda879" fill="none" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="7 5"/>
+<text x="24" y="513" font-size="16" fill="#c0cede" font-weight="400" text-anchor="start">Historical simulation   /   10 bps per dollar traded</text>
+<text x="872" y="513" font-size="16" fill="#c0cede" font-weight="400" text-anchor="end">Session marks · PPO and hold nearly overlap</text>
+</svg>

@@ -49,23 +49,29 @@ For Deribit, I built a Rust handler that combines two multicast feeds. When one 
 
 **Does a learned rebalancing policy beat simply holding the portfolio?** I built a backtester in Python and PyTorch and ran it on Hyperliquid perpetuals and a separate set of 18 ETFs from Interactive Brokers (IBKR). A CNN–Transformer set long/short target weights. I used proximal policy optimisation (PPO) to learn how far to rebalance.
 
-I compared PPO with a fixed rebalancing rule and with holding the starting positions unchanged. The markets cover different periods, so compare strategies within each panel.
+I started each strategy with the same positions and charged 10 basis points per dollar traded. Each chart shows cumulative net return above drawdown. The markets cover different periods and use different scales.
 
-![Historical net returns for fixed stat-arb, PPO and holding respectively. Hyperliquid, 1 July to 21 November 2026: +7.06%, +1.83%, +0.71%. IBKR ETFs, 22 October to 20 November 2026: −1.49%, −0.14%, −0.15%.](./assets/portfolio-returns.svg)
+![Hyperliquid backtest. The fixed stat-arb rule recovered from its August drawdown to finish at +7.06%. PPO finished at +1.83% and holding at +0.71%.](./assets/hl-curves.svg)
+
+**Hyperliquid** · PPO reduced maximum drawdown from 2.07% to 1.28% but gave up 5.23 percentage points of return versus the fixed rule. The replay recorded stale prices on some holdings, so flat stretches can mask risk. These dates overlap earlier research.
+
+![IBKR ETF backtest. PPO and holding tracked each other closely, finishing at −0.14% and −0.15%. The fixed rule fell to −1.49%.](./assets/ibkr-curves.svg)
+
+**IBKR** · PPO beat the fixed rule by 1.35 percentage points. But it held on 152 of 153 hourly decisions and finished just **one basis point** ahead of holding throughout. That short test gave me little evidence of a repeatable advantage.
 
 <details>
-<summary>View returns and cost assumptions as text</summary>
+<summary>Compare final returns and check the backtest assumptions</summary>
 
-Returns include a cost of 10 basis points per dollar traded and funding for perpetuals.
+Returns include trading costs and, for perpetuals, recorded funding. I calculated returns and peak-to-trough losses from every hourly mark. The charts show daily or session samples plus the final mark, so a drawdown can reach its maximum between plotted points.
 
 | Historical net return | Fixed stat-arb rule | PPO | Hold starting positions |
 | --- | ---: | ---: | ---: |
 | Hyperliquid · 1 Jul–21 Nov 2026 | +7.06% | +1.83% | +0.71% |
 | IBKR ETFs · 22 Oct–20 Nov 2026 | −1.49% | −0.14% | −0.15% |
 
-</details>
+[View the final returns side by side](./assets/portfolio-returns.svg)
 
-On Hyperliquid, PPO reduced maximum drawdown from 2.07% to 1.28% but gave up 5.23 percentage points of return. On IBKR, PPO held on 152 of 153 hourly decisions. PPO beat the fixed rule by 1.35 percentage points, yet finished just **one basis point** ahead of holding.
+</details>
 
 <details>
 <summary><strong>What if PPO also chooses the portfolio weights?</strong></summary>
@@ -73,8 +79,6 @@ On Hyperliquid, PPO reduced maximum drawdown from 2.07% to 1.28% but gave up 5.2
 In a separate IBKR simulation from January 2024 to November 2026, I combined three PPO policies to allocate across five ETFs and cash. I explored a further adjustment after seeing the results. A simple two-ETF portfolio still had a higher Sharpe ratio (0.96 versus 0.78) and a smaller maximum drawdown (22.6% versus 32.0%).
 
 </details>
-
-These are backtests. The Hyperliquid dates overlap earlier research, and the short IBKR window gives little evidence of a repeatable advantage.
 
 ## Omni Universe
 
