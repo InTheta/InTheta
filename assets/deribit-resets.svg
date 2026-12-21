@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="284" viewBox="0 0 840 284"><title>Deribit book reset counters with one feed and two feeds</title>
+<rect x="0" y="0" width="840" height="284" rx="15" fill="#101825"/>
+<g font-family="Arial, sans-serif">
+<text x="26" y="37" font-size="24" font-weight="700" fill="#f4f7ff">Order book resets</text>
+<rect x="478" y="23" width="14" height="14" rx="3" fill="#b5c4d9"/>
+<text x="501" y="37" font-size="19" font-weight="400" fill="#f4f7ff">Feed B only</text>
+<rect x="636" y="23" width="14" height="14" rx="3" fill="#55e3c1"/>
+<text x="659" y="37" font-size="19" font-weight="400" fill="#f4f7ff">Merged A + B</text>
+<rect x="26" y="54" width="788" height="1" rx="3" fill="#2a3b50"/>
+<text x="26" y="94" font-size="20" font-weight="700" fill="#f4f7ff">Recorder</text>
+<rect x="164" y="71" width="587.4" height="12" rx="3" fill="#b5c4d9"/>
+<text x="762" y="83" font-size="18" font-weight="700" fill="#b5c4d9">89</text>
+<rect x="164" y="92" width="72.6" height="12" rx="3" fill="#55e3c1"/>
+<text x="248" y="104" font-size="18" font-weight="700" fill="#55e3c1">11</text>
+<text x="26" y="150" font-size="20" font-weight="700" fill="#f4f7ff">Options</text>
+<rect x="164" y="127" width="402.59999999999997" height="12" rx="3" fill="#b5c4d9"/>
+<text x="578" y="139" font-size="18" font-weight="700" fill="#b5c4d9">61</text>
+<rect x="164" y="148" width="46.199999999999996" height="12" rx="3" fill="#55e3c1"/>
+<text x="221" y="160" font-size="18" font-weight="700" fill="#55e3c1">7</text>
+<text x="26" y="206" font-size="20" font-weight="700" fill="#f4f7ff">Prediction</text>
+<rect x="164" y="183" width="415.79999999999995" height="12" rx="3" fill="#b5c4d9"/>
+<text x="591" y="195" font-size="18" font-weight="700" fill="#b5c4d9">63</text>
+<rect x="164" y="204" width="99.0" height="12" rx="3" fill="#55e3c1"/>
+<text x="274" y="216" font-size="18" font-weight="700" fill="#55e3c1">15</text>
+<text x="26" y="262" font-size="18" font-weight="400" fill="#b5c4d9">Equinix LD4   /   14 Dec 2026   /   Separate 121–122 second windows per service</text>
+</g></svg>
