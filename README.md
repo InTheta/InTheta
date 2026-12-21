@@ -22,22 +22,18 @@ On a historical BTC recording, the checked Rattle build matched my Rust referenc
 
 I built a proprietary Python pipeline that helps traders see what changed in a developing story and which instruments it affects. Ten headlines repeating a proposal can bury the one that confirms a decision.
 
-**Could a model answer without hindsight?** Take this fictional buyback story.
+**One story can provide three different training examples.** Ask the same question on Monday, Wednesday and Friday. Each answer has to reflect what was public that day.
 
-| When | What the company reported |
-| --- | --- |
-| Monday | The board is considering a share buyback. |
-| Wednesday | The board authorised purchases of up to £50 million. |
-| Friday | The company bought £2 million of shares on Thursday. |
+![Fictional buyback timeline. On Monday the board considers a buyback. On Wednesday it approves a £50 million limit. Only on Friday does the company report buying £2 million of shares on Thursday.](./assets/news-timeline.svg)
 
 <details>
 <summary><strong>How much had the company spent by Wednesday evening? Show answer</strong></summary>
 
-**Unknown.** £50 million was the spending limit. Friday’s report describes a later purchase. Wednesday’s evidence supports neither a £50 million spend nor a claim that the company had spent nothing.
+**Unknown.** The £50 million figure was a limit. Friday’s report describes a later purchase. Even a claim of zero spending would need evidence.
 
 </details>
 
-I can replay the information available when a question was asked. Once reviewed for quality and usage rights, those snapshots could support supervised training and evaluation. Here, a model needs to recognise when the evidence supports a number and when it should say “unknown”.
+I can replay the news as it appeared at each point in time. After quality and rights checks, those snapshots could support supervised training. They also let me test whether a model can tell the difference between permission to spend and evidence of spending.
 
 [Explore a synthetic news event in the public SDK](https://github.com/InTheta/omni-universe-sdks/blob/main/packages/typescript/examples/ws-news.ts)
 
@@ -86,5 +82,11 @@ After more than a decade DJing and producing music, I’m bringing my trading sy
 - [T3 Code](https://github.com/pingdotgg/t3code/pull/43504) · Fixed a restart bug so a worker can resume a waiting Codex goal while manually paused goals stay paused.
 - [Interactive Brokers in Rust](https://github.com/wboayue/rust-ibapi/pull/625) · Fixed daily bars landing in 1970 when the decoder treated a calendar date as Unix seconds.
 - [DefiLlama](https://github.com/DefiLlama/dimension-adapters/pull/7627) · Added the Omni Terminal adapter for Hyperliquid builder activity.
+
+## Open upstream PRs · Suhina
+
+- [Mixer Undo · #1907](https://github.com/suhina-daw/suhina-daw/pull/1907) · Prevent an older pan change from overriding Undo when both arrive between audio callbacks.
+- [Timeline zoom · #1908](https://github.com/suhina-daw/suhina-daw/pull/1908) · Keep the beat under the pointer in place while dragging vertically to zoom.
+- [View controls · #1909](https://github.com/suhina-daw/suhina-daw/pull/1909) · Give Launcher and Arrangement distinct icons while preserving drag-to-switch behaviour.
 
 ![Market ticks, a drum break and an agent approval path](./assets/signals.svg)

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="306" viewBox="0 0 840 306" font-family="DejaVu Sans,Arial,sans-serif">
+<title>Fictional buyback timeline. The correct training answer changes as evidence arrives.</title>
+<rect width="840" height="306" rx="16" fill="#101825"/>
+<text x="24" y="37" fill="#f2f6ff" font-weight="700" font-size="25">What has the company confirmed?</text>
+<text x="624" y="36" fill="#bdcce1" font-weight="400" font-size="19">Fictional example</text>
+<path d="M24 56H816 M35 94H795" stroke="#41546d" stroke-width="2"/>
+<circle cx="34" cy="94" r="8" stroke="#b4a1ff" fill="#101825" stroke-width="3"/><rect x="51" y="69" width="116" height="44" fill="#101825"/><rect x="24" y="178" width="252" height="77" rx="9" fill="#1d2c40"/>
+<text x="58" y="101" fill="#b4a1ff" font-weight="700" font-size="20">Monday</text>
+<text x="24" y="135" fill="#f2f6ff" font-weight="400" font-size="20">Board considers</text>
+<text x="24" y="160" fill="#f2f6ff" font-weight="400" font-size="20">a share buyback</text>
+<text x="38" y="206" fill="#bdcce1" font-weight="400" font-size="18">Proposal</text>
+<text x="38" y="239" fill="#b4a1ff" font-weight="700" font-size="23">No decision yet</text>
+<circle cx="304" cy="94" r="8" stroke="#fda879" fill="#101825" stroke-width="3"/><rect x="321" y="69" width="156" height="44" fill="#101825"/><rect x="294" y="178" width="252" height="77" rx="9" fill="#1d2c40"/>
+<text x="328" y="101" fill="#fda879" font-weight="700" font-size="20">Wednesday</text>
+<text x="294" y="135" fill="#f2f6ff" font-weight="400" font-size="20">Board approves</text>
+<text x="294" y="160" fill="#f2f6ff" font-weight="400" font-size="20">up to £50 million</text>
+<text x="308" y="206" fill="#bdcce1" font-weight="400" font-size="18">Authorisation</text>
+<text x="308" y="239" fill="#fda879" font-weight="700" font-size="23">£50m limit</text>
+<circle cx="574" cy="94" r="8" stroke="#55e3c1" fill="#101825" stroke-width="3"/><rect x="591" y="69" width="95" height="44" fill="#101825"/><rect x="564" y="178" width="252" height="77" rx="9" fill="#1d2c40"/>
+<text x="598" y="101" fill="#55e3c1" font-weight="700" font-size="20">Friday</text>
+<text x="564" y="135" fill="#f2f6ff" font-weight="400" font-size="20">Company reports</text>
+<text x="564" y="160" fill="#f2f6ff" font-weight="400" font-size="20">a Thursday purchase</text>
+<text x="578" y="206" fill="#bdcce1" font-weight="400" font-size="18">Execution</text>
+<text x="578" y="239" fill="#55e3c1" font-weight="700" font-size="23">£2m bought</text>
+<text x="24" y="287" fill="#f2f6ff" font-weight="700" font-size="18">Training example</text>
+<text x="218" y="287" fill="#bdcce1" font-weight="400" font-size="18">Friday’s report cannot justify an answer on Wednesday.</text>
+</svg>
