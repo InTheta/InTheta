@@ -6,7 +6,7 @@ I’m the founder of [Omni Terminal](https://omniterminal.app/terminal) and co-f
 
 **UK · Open to roles in trading systems, data infrastructure and applied AI**
 
-[Trading](#hft-and-options-market-making) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Music](#pressure-one--from-trading-systems-to-music) · [Research](#options-research) · [Open source](#merged-upstream)
+[Trading](#hft-and-options-market-making) · [Portfolio research](#portfolio-construction-and-statistical-arbitrage) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Music](#pressure-one--from-trading-systems-to-music) · [Options](#options-research) · [Open source](#merged-upstream)
 
 ## [Hyperliquid Rattle](https://github.com/InTheta/hyperliquid-rattle) · Who gets the next fill?
 
@@ -44,6 +44,28 @@ At MYMO I built our Kyan SDK and live options market maker. An order can still f
 For Deribit, I built a Rust handler that combines two multicast feeds. When one drops an update, the other can supply it. In a live comparison at Equinix LD4, the recorder saw **11 resets with both feeds versus 89 on feed B alone**.
 
 [How the handler recovers a missing update](./feed-recovery.md) · [Compare all three services](./assets/deribit-resets.svg)
+
+## Portfolio construction and statistical arbitrage
+
+**Does a learned rebalancing policy beat simply holding the portfolio?** I built a backtester in Python and PyTorch and ran it on Hyperliquid perpetuals and a separate set of 18 ETFs from Interactive Brokers (IBKR). A CNN–Transformer set long/short target weights. I tested whether proximal policy optimisation (PPO) could improve on a fixed rule by choosing how far to move towards those targets.
+
+Each historical replay started all three strategies with the same positions. Returns are net of 10 basis points per dollar traded, with funding included for perpetuals.
+
+| Historical net return | Fixed stat-arb rule | PPO | Hold starting positions |
+| --- | ---: | ---: | ---: |
+| Hyperliquid · 1 Jul–21 Nov 2026 | +7.06% | +1.83% | +0.71% |
+| IBKR ETFs · 22 Oct–20 Nov 2026 | −1.49% | −0.14% | −0.15% |
+
+On Hyperliquid, PPO reduced maximum drawdown from 2.07% to 1.28% but gave up 5.23 percentage points of return. On IBKR, PPO held on 152 of 153 hourly decisions. PPO beat the fixed rule by 1.35 percentage points, yet finished just **one basis point** ahead of holding.
+
+<details>
+<summary><strong>What if PPO also chooses the portfolio weights?</strong></summary>
+
+In a separate IBKR simulation from January 2024 to November 2026, I combined three PPO policies to allocate across five ETFs and cash. I explored a further adjustment after seeing the results. A simple two-ETF portfolio still had a higher Sharpe ratio (0.96 versus 0.78) and a smaller maximum drawdown (22.6% versus 32.0%).
+
+</details>
+
+These are backtests. The Hyperliquid dates overlap earlier research, and the short IBKR window gives little evidence of a repeatable advantage.
 
 ## Omni Universe
 
