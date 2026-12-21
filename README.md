@@ -1,8 +1,8 @@
 # Will Lucas
 
-I build trading systems and tools for AI agents. I started automating trades with my own capital in 2018, co-founded MYMO and built [Omni Terminal](https://omniterminal.app/terminal). After a decade behind the decks, I’m applying the same engineering to music production.
+I build trading systems, financial AI and tools for agents. I started automating trades with my own capital in 2018, co-founded MYMO and built [Omni Terminal](https://omniterminal.app/terminal). After a decade behind the decks, I’m applying the same engineering to music production.
 
-**Python** is my strongest language. I use it for research, data pipelines and independent checks on the systems I build in **Rust** and **TypeScript**.
+**Python** is my strongest language. I used it to build [Omni AI News](#omni-ai-news) and to test my trading systems. I also work in **Rust** and **TypeScript**.
 
 **UK · Open to roles in trading systems, data infrastructure and applied AI**
 
@@ -17,6 +17,16 @@ My replay engine reconstructs individual orders (L4) and totals at each price (L
 [Read the Python notebook](https://github.com/InTheta/InTheta/blob/main/queue.ipynb) · [Change the sell size in Colab](https://colab.research.google.com/github/InTheta/InTheta/blob/main/queue.ipynb) · [Inspect the independent queue model](https://github.com/InTheta/hyperliquid-rattle/blob/main/model.py)
 
 On a historical BTC recording, the checked Rattle build matched my Rust reference across [**141,337 consecutive block transitions**](https://github.com/InTheta/hyperliquid-rattle/blob/main/VERIFICATION.md#historical-validation). In a smaller benchmark, reusing one output buffer [cut full snapshot replay time by **59–63%**](https://github.com/InTheta/hyperliquid-rattle/blob/main/docs/BENCHMARKS.md).
+
+## Omni AI News
+
+I built a proprietary Python pipeline that turns financial headlines into a timeline of what changed and which instruments are affected.
+
+Imagine a company says it’s **considering** a buyback. Ten outlets repeat the story. Two days later, the board **approves** it. A trader needs to see the approval without wading through ten copies of the proposal.
+
+**Why this matters for model training** · I can replay what was known at each point in time. The same story can yield two supervised learning examples with different correct answers. A model that calls the buyback approved on day one is wrong, even if its prediction comes true. That makes the examples useful for testing whether a model sticks to the evidence. Training use depends on quality and rights review.
+
+[Explore a synthetic news event in the public SDK](https://github.com/InTheta/omni-universe-sdks/blob/main/packages/typescript/examples/ws-news.ts)
 
 ## HFT and options market making
 
