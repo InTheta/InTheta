@@ -1,36 +1,49 @@
 # Will Lucas
 
-I build trading systems, financial AI and tools for agents. I started automating trades with my own capital in 2018, co-founded MYMO and built [Omni Terminal](https://omniterminal.app/terminal). After a decade behind the decks, I’m applying the same engineering to music production.
+I’m the founder of [Omni Terminal](https://omniterminal.app/terminal) and co-founder of MYMO. I started automating trades with my own capital in 2018. These days I build market data systems, financial AI and tools for agents.
 
-**Python** is my strongest language. I used it to build [Omni AI News](#omni-ai-news) and to test my trading systems. I also work in **Rust** and **TypeScript**.
+**Python** is my strongest language. I use it to [replay financial news](#omni-ai-news) and [check who gets filled](https://github.com/InTheta/InTheta/blob/main/queue.ipynb). I write **Rust** for real-time systems and **TypeScript** for [developer tools](https://github.com/InTheta/omni-universe-sdks).
 
 **UK · Open to roles in trading systems, data infrastructure and applied AI**
 
-[Try a Python experiment](https://github.com/InTheta/InTheta/blob/main/queue.ipynb) · [Explore Omni](https://github.com/InTheta/omni-universe-sdks) · [Search jobs with Claude](https://mujs.wildoakdigital.uk/connect) · [Explore Pressure One](https://github.com/InTheta/suhina-daw/tree/pressure)
+[Trading](#hft-and-options-market-making) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Music](#pressure-one--from-trading-systems-to-music) · [Research](#options-research) · [Open source](#merged-upstream)
 
 ## [Hyperliquid Rattle](https://github.com/InTheta/hyperliquid-rattle) · Who gets the next fill?
 
-My replay engine reconstructs individual orders (L4) and totals at each price (L2). Here’s a bug a price chart would miss. Order 4 belongs ahead of order 2. Put it at the back and the price, size and order count still look right.
+My replay engine reconstructs individual orders (L4) and totals at each price (L2). In this example, order 4 belongs ahead of order 2. Put it at the back and the wrong order gets filled, even though every price and total still matches.
 
 [![Synthetic example at price 99. A sale of 1.5 fills order 1 and then 0.5 of order 4. Appending order 4 incorrectly gives that half-unit to order 2.](./assets/queue.svg)](https://github.com/InTheta/InTheta/blob/main/queue.ipynb)
 
-[Read the Python notebook](https://github.com/InTheta/InTheta/blob/main/queue.ipynb) · [Change the sell size in Colab](https://colab.research.google.com/github/InTheta/InTheta/blob/main/queue.ipynb) · [Inspect the independent queue model](https://github.com/InTheta/hyperliquid-rattle/blob/main/model.py)
+[Change the sell size in Colab](https://colab.research.google.com/github/InTheta/InTheta/blob/main/queue.ipynb) · [Rattle matching code](https://github.com/InTheta/hyperliquid-rattle/blob/3d88a8055cc182509018209cd43c0327ce3bfe3c/book.rt#L46-L89) · [Independent Python model](https://github.com/InTheta/hyperliquid-rattle/blob/main/model.py)
 
 On a historical BTC recording, the checked Rattle build matched my Rust reference across [**141,337 consecutive block transitions**](https://github.com/InTheta/hyperliquid-rattle/blob/main/VERIFICATION.md#historical-validation). In a smaller benchmark, reusing one output buffer [cut full snapshot replay time by **59–63%**](https://github.com/InTheta/hyperliquid-rattle/blob/main/docs/BENCHMARKS.md).
 
 ## Omni AI News
 
-I built a proprietary Python pipeline that turns financial headlines into a timeline of what changed and which instruments are affected.
+I built a proprietary Python pipeline that helps traders see what changed in a developing story and which instruments it affects. Ten headlines repeating a proposal can bury the one that confirms a decision.
 
-Imagine a company says it’s **considering** a buyback. Ten outlets repeat the story. Two days later, the board **approves** it. A trader needs to see the approval without wading through ten copies of the proposal.
+**Could a model answer without hindsight?** Take this fictional buyback story.
 
-**Why this matters for model training** · I can replay what was known at each point in time. The same story can yield two supervised learning examples with different correct answers. A model that calls the buyback approved on day one is wrong, even if its prediction comes true. That makes the examples useful for testing whether a model sticks to the evidence. Training use depends on quality and rights review.
+| When | What the company reported |
+| --- | --- |
+| Monday | The board is considering a share buyback. |
+| Wednesday | The board authorised purchases of up to £50 million. |
+| Friday | The company bought £2 million of shares on Thursday. |
+
+<details>
+<summary><strong>How much had the company spent by Wednesday evening? Show answer</strong></summary>
+
+**Unknown.** £50 million was the spending limit. Friday’s report describes a later purchase. Wednesday’s evidence supports neither a £50 million spend nor a claim that the company had spent nothing.
+
+</details>
+
+I can replay the information available when a question was asked. Once reviewed for quality and usage rights, those snapshots could support supervised training and evaluation. Here, a model needs to recognise when the evidence supports a number and when it should say “unknown”.
 
 [Explore a synthetic news event in the public SDK](https://github.com/InTheta/omni-universe-sdks/blob/main/packages/typescript/examples/ws-news.ts)
 
 ## HFT and options market making
 
-At MYMO I built our Kyan SDK and live options market maker. A cancellation request can cross a fill on the wire. The maker had to account for that exposure when sizing a hedge.
+At MYMO I built our Kyan SDK and live options market maker. An order can still fill while a cancellation is in flight, so the maker had to account for that risk when sizing a hedge.
 
 For Deribit, I built a Rust handler that combines two multicast feeds. When one drops an update, the other can supply it. In a live comparison at Equinix LD4, the recorder saw **11 resets with both feeds versus 89 on feed B alone**.
 
@@ -47,7 +60,7 @@ For Deribit, I built a Rust handler that combines two multicast feeds. When one 
 
 **[Mega Ultimate Job Search](https://mujs.wildoakdigital.uk/)** grew out of my own job search. I built an MCP connector for Claude that merges duplicate vacancies and flags gaps in coverage. Public search is free and application history stays private.
 
-> [Try this search](https://mujs.wildoakdigital.uk/?query=Python&country=GB&require_country=true&work_mode=remote&days=7#results) or [ask Claude](https://mujs.wildoakdigital.uk/connect) to find remote Python jobs posted this week that explicitly list the UK. Show the evidence and link to the original advert.
+> [Try this search](https://mujs.wildoakdigital.uk/?query=Python&country=GB&require_country=true&work_mode=remote&days=7#results) or [ask Claude](https://mujs.wildoakdigital.uk/connect) to find remote Python jobs posted in the last seven days that explicitly list the UK. Show the evidence and link to the original advert.
 
 **[Ohnode ACM](https://github.com/InTheta/agent-capability-middleware)** lets a person approve one specific API purchase while the gateway keeps the wallet key. The agent gets a receipt. [Try the mock MCP demo](https://github.com/InTheta/agent-capability-middleware/blob/main/docs/mcp-stdio.md) or inspect the Base Sepolia testnet payment flow.
 
@@ -55,7 +68,7 @@ For Deribit, I built a Rust handler that combines two multicast feeds. When one 
 
 ## [Pressure One](https://github.com/InTheta/suhina-daw/tree/pressure) · From trading systems to music
 
-A quote goes stale when the book changes. In the studio, a mix suggestion goes stale when I move a fader. In my Rust fork of Suhina, I check the measured levels again before applying an edit. If a fader has moved, Pressure asks for a fresh measurement.
+After more than a decade DJing and producing music, I’m bringing my trading systems experience into the studio. A quote goes stale when the book changes. A mix suggestion goes stale when I move a fader. My Rust fork of Suhina lets me audition a change during playback and checks the fader position again before applying it.
 
 ![Example drum track at the same playback position, original versus a 2 dB quieter preview. Apply creates one undo step, discard keeps the original, and editing the project invalidates the analysis.](./assets/pressure-preview.svg)
 
