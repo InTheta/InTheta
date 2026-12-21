@@ -47,14 +47,23 @@ For Deribit, I built a Rust handler that combines two multicast feeds. When one 
 
 ## Portfolio construction and statistical arbitrage
 
-**Does a learned rebalancing policy beat simply holding the portfolio?** I built a backtester in Python and PyTorch and ran it on Hyperliquid perpetuals and a separate set of 18 ETFs from Interactive Brokers (IBKR). A CNN–Transformer set long/short target weights. I tested whether proximal policy optimisation (PPO) could improve on a fixed rule by choosing how far to move towards those targets.
+**Does a learned rebalancing policy beat simply holding the portfolio?** I built a backtester in Python and PyTorch and ran it on Hyperliquid perpetuals and a separate set of 18 ETFs from Interactive Brokers (IBKR). A CNN–Transformer set long/short target weights. I used proximal policy optimisation (PPO) to learn how far to rebalance.
 
-Each historical replay started all three strategies with the same positions. Returns are net of 10 basis points per dollar traded, with funding included for perpetuals.
+I compared PPO with a fixed rebalancing rule and with holding the starting positions unchanged. The markets cover different periods, so compare strategies within each panel.
+
+![Historical net returns for fixed stat-arb, PPO and holding respectively. Hyperliquid, 1 July to 21 November 2026: +7.06%, +1.83%, +0.71%. IBKR ETFs, 22 October to 20 November 2026: −1.49%, −0.14%, −0.15%.](./assets/portfolio-returns.svg)
+
+<details>
+<summary>View returns and cost assumptions as text</summary>
+
+Returns include a cost of 10 basis points per dollar traded and funding for perpetuals.
 
 | Historical net return | Fixed stat-arb rule | PPO | Hold starting positions |
 | --- | ---: | ---: | ---: |
 | Hyperliquid · 1 Jul–21 Nov 2026 | +7.06% | +1.83% | +0.71% |
 | IBKR ETFs · 22 Oct–20 Nov 2026 | −1.49% | −0.14% | −0.15% |
+
+</details>
 
 On Hyperliquid, PPO reduced maximum drawdown from 2.07% to 1.28% but gave up 5.23 percentage points of return. On IBKR, PPO held on 152 of 153 hourly decisions. PPO beat the fixed rule by 1.35 percentage points, yet finished just **one basis point** ahead of holding.
 

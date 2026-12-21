@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="472" viewBox="0 0 840 472" font-family="DejaVu Sans,Arial,sans-serif">
+<title>Net returns for three rebalancing strategies in two historical simulations</title>
+<desc>Hyperliquid: fixed stat-arb +7.06%, PPO +1.83%, hold +0.71%. IBKR ETFs: fixed stat-arb −1.49%, PPO −0.14%, hold −0.15%. Compare strategies within each period.</desc>
+<rect width="840" height="472" rx="16" fill="#101825"/>
+<text x="24" y="37" fill="#f2f6ff" font-size="26" font-weight="700" text-anchor="start">Net return by strategy</text>
+<text x="814" y="36" fill="#bdcce1" font-size="19" font-weight="400" text-anchor="end">Historical backtests</text>
+<path d="M24 56H816 M24 246H816" stroke="#35445a" stroke-width="1"/>
+<text x="24" y="92" fill="#f2f6ff" font-size="22" font-weight="700" text-anchor="start">Hyperliquid perpetuals</text>
+<text x="814" y="92" fill="#bdcce1" font-size="19" font-weight="400" text-anchor="end">1 Jul – 21 Nov 2026</text>
+<path d="M172 107v103" stroke="#2a3a50" stroke-width="1"/>
+<text x="172" y="231" fill="#bdcce1" font-size="16" font-weight="400" text-anchor="middle">−2%</text>
+<path d="M276 107v103" stroke="#91a4bd" stroke-width="2"/>
+<text x="276" y="231" fill="#f2f6ff" font-size="16" font-weight="400" text-anchor="middle">0%</text>
+<path d="M380 107v103" stroke="#2a3a50" stroke-width="1"/>
+<text x="380" y="231" fill="#bdcce1" font-size="16" font-weight="400" text-anchor="middle">2%</text>
+<path d="M484 107v103" stroke="#2a3a50" stroke-width="1"/>
+<text x="484" y="231" fill="#bdcce1" font-size="16" font-weight="400" text-anchor="middle">4%</text>
+<path d="M588 107v103" stroke="#2a3a50" stroke-width="1"/>
+<text x="588" y="231" fill="#bdcce1" font-size="16" font-weight="400" text-anchor="middle">6%</text>
+<path d="M692 107v103" stroke="#2a3a50" stroke-width="1"/>
+<text x="692" y="231" fill="#bdcce1" font-size="16" font-weight="400" text-anchor="middle">8%</text>
+<text x="24" y="131" fill="#f2f6ff" font-size="19" font-weight="400" text-anchor="start">Fixed stat-arb</text>
+<rect x="276.00" y="115" width="367.12" height="18" rx="3" fill="#55e3c1"/>
+<text x="814" y="131" fill="#55e3c1" font-size="21" font-weight="700" text-anchor="end">+7.06%</text>
+<text x="24" y="165" fill="#f2f6ff" font-size="19" font-weight="400" text-anchor="start">PPO</text>
+<rect x="276.00" y="149" width="95.16" height="18" rx="3" fill="#b4a1ff"/>
+<text x="814" y="165" fill="#b4a1ff" font-size="21" font-weight="700" text-anchor="end">+1.83%</text>
+<text x="24" y="199" fill="#f2f6ff" font-size="19" font-weight="400" text-anchor="start">Hold</text>
+<rect x="276.00" y="183" width="36.92" height="18" rx="3" fill="#fda879"/>
+<text x="814" y="199" fill="#fda879" font-size="21" font-weight="700" text-anchor="end">+0.71%</text>
+<text x="24" y="280" fill="#f2f6ff" font-size="22" font-weight="700" text-anchor="start">IBKR ETFs</text>
+<text x="814" y="280" fill="#bdcce1" font-size="19" font-weight="400" text-anchor="end">22 Oct – 20 Nov 2026</text>
+<path d="M172 295v103" stroke="#2a3a50" stroke-width="1"/>
+<path d="M276 295v103" stroke="#91a4bd" stroke-width="2"/>
+<path d="M380 295v103" stroke="#2a3a50" stroke-width="1"/>
+<path d="M484 295v103" stroke="#2a3a50" stroke-width="1"/>
+<path d="M588 295v103" stroke="#2a3a50" stroke-width="1"/>
+<path d="M692 295v103" stroke="#2a3a50" stroke-width="1"/>
+<text x="24" y="319" fill="#f2f6ff" font-size="19" font-weight="400" text-anchor="start">Fixed stat-arb</text>
+<rect x="198.52" y="303" width="77.48" height="18" rx="3" fill="#55e3c1"/>
+<text x="814" y="319" fill="#55e3c1" font-size="21" font-weight="700" text-anchor="end">−1.49%</text>
+<text x="24" y="353" fill="#f2f6ff" font-size="19" font-weight="400" text-anchor="start">PPO</text>
+<rect x="268.72" y="337" width="7.28" height="18" rx="3" fill="#b4a1ff"/>
+<text x="814" y="353" fill="#b4a1ff" font-size="21" font-weight="700" text-anchor="end">−0.14%</text>
+<text x="24" y="387" fill="#f2f6ff" font-size="19" font-weight="400" text-anchor="start">Hold</text>
+<rect x="268.20" y="371" width="7.80" height="18" rx="3" fill="#fda879"/>
+<text x="814" y="387" fill="#fda879" font-size="21" font-weight="700" text-anchor="end">−0.15%</text>
+<path d="M24 418H816" stroke="#35445a" stroke-width="1"/>
+<text x="24" y="451" fill="#bdcce1" font-size="18" font-weight="400" text-anchor="start">Same starting positions within each test</text>
+<text x="814" y="451" fill="#bdcce1" font-size="18" font-weight="400" text-anchor="end">10 bps per dollar traded</text>
+</svg>
