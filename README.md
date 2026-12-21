@@ -78,10 +78,15 @@ These are backtests. The Hyperliquid dates overlap earlier research, and the sho
 
 ## Omni Universe
 
-**[Omni Terminal](https://omniterminal.app/terminal)** connects SvelteKit to Rust market data services. Two markets can share a ticker, so I carry the venue and instrument together through the chart, order book and order ticket. [Stream five BTC trades in TypeScript](https://github.com/InTheta/omni-universe-sdks/blob/main/packages/typescript/examples/ws-market.ts)
+I built different ways to use the same market data. Traders can compare a live order book with historical prices in [Omni Terminal](https://omniterminal.app/terminal). Developers can build with the [Omni SDKs](https://github.com/InTheta/omni-universe-sdks) or use the Ohnode pilot for managed access to node feeds.
 
+![Hyperliquid nodes supply live order books to the Ohnode pilot and feed the data warehouse. Omni SDKs and Omni Terminal give developers and traders access to live and historical market data.](./assets/omni-universe.svg)
+
+- **Omni Terminal** · Two markets can share a ticker. I carry the venue and instrument together from the Rust services to the SvelteKit chart, order book and order ticket.
 - **Historical data** · I reconciled 501 days of Hyperliquid candles against Parquet manifests and checked ClickHouse queries for gaps and duplicates where recent data meets the archive.
 - **Ohnode** · In two controlled failover tests, the client kept its order book subscription and resumed from a fresh snapshot on the standby server in about a second.
+
+[Stream five BTC trades in TypeScript](https://github.com/InTheta/omni-universe-sdks/blob/main/packages/typescript/examples/ws-market.ts)
 
 ## AI agents and products
 

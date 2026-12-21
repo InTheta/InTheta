@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" font-family="DejaVu Sans,Arial,sans-serif">
+<title>Omni Universe · From node data to market tools</title>
+<desc>Hyperliquid nodes provide live data and feed the historical warehouse. Ohnode offers managed node access in a private pilot. Omni SDKs and Omni Terminal give developers and traders access to live and historical market data.</desc>
+<rect width="900" height="408" rx="16" fill="#101825"/>
+<g fill="#f2f6ff" font-size="24" font-weight="700">
+<text x="26" y="39">From node data to market tools</text>
+<text x="872" y="38" text-anchor="end" fill="#bdcce1" font-size="18" font-weight="400">Omni Universe</text>
+</g>
+<path d="M26 58H874" stroke="#35445a"/>
+<g fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path stroke="#55e3c1" d="M270 122H614m-8-6 8 6-8 6M146 166V298m-6-8 6 8 6-8M303 122V225Q303 237 315 237H340m-8-6 8 6-8 6"/>
+<path stroke="#b4a1ff" d="M270 344H291Q303 344 303 332V277Q303 265 315 265H340m-8-6 8 6-8 6"/>
+<path stroke="#bdcce1" d="M550 251H585V246Q585 234 597 234H614m-8-6 8 6-8 6M585 251V332Q585 344 597 344H614m-8-6 8 6-8 6"/>
+</g>
+<g fill="#101825">
+<rect x="360" y="101" width="182" height="42"/>
+<rect x="63" y="213" width="165" height="38"/>
+</g>
+<g font-size="18" text-anchor="middle">
+<text x="451" y="128" fill="#55e3c1">Live order books</text>
+<text x="146" y="239" fill="#bdcce1">Market history</text>
+</g>
+<g fill="#19283b" stroke="#35475e">
+<rect x="23" y="79" width="247" height="87" rx="12"/>
+<rect x="23" y="301" width="247" height="86" rx="12"/>
+<rect x="618" y="79" width="258" height="87" rx="12"/>
+<rect x="618" y="190" width="258" height="87" rx="12"/>
+<rect x="618" y="301" width="258" height="86" rx="12"/>
+<rect x="344" y="186" width="206" height="130" rx="14" stroke="#6c88a5" fill="#1d3046"/>
+</g>
+<g font-size="21" font-weight="700">
+<text x="40" y="115" fill="#55e3c1">Hyperliquid nodes</text>
+<text x="40" y="337" fill="#b4a1ff">Data warehouse</text>
+<text x="636" y="115" fill="#55e3c1">Ohnode</text>
+<text x="636" y="226" fill="#b4a1ff">Omni SDKs</text>
+<text x="636" y="337" fill="#fda879">Omni Terminal</text>
+<text x="447" y="260" text-anchor="middle" fill="#f2f6ff">Market data</text>
+</g>
+<g font-size="18" fill="#d0dced">
+<text x="40" y="144">Live market updates</text>
+<text x="40" y="366">Historical queries</text>
+<text x="636" y="144">Managed node access</text>
+<text x="636" y="255">Apps and agents</text>
+<text x="636" y="366">Charts and trading</text>
+<text x="447" y="289" text-anchor="middle">Live + historical</text>
+</g>
+<g stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#55e3c1" d="M402 219h13l7-13 10 26 8-13h9"/>
+<path stroke="#b4a1ff" d="M449 219h9l6-8 9 16 7-8h12"/>
+<path stroke="#b4a1ff" d="M825 211l-9 9 9 9m24-18 9 9-9 9m-9-20-6 22"/>
+<path stroke="#fda879" d="M822 339l10-12 8 5 16-16m-11 0h11v11"/>
+</g>
+<rect x="774" y="94" width="83" height="27" rx="13" fill="#163e40"/>
+<text x="815" y="113" text-anchor="middle" fill="#77e9ce" font-size="15" font-weight="700">PILOT</text>
+</svg>
