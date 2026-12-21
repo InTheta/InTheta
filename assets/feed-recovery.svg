@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="295" viewBox="0 0 840 295"><title>Two feeds can cover different gaps, but neither delivered update 105</title>
+<rect x="0" y="0" width="840" height="295" rx="15" fill="#101825"/>
+<g font-family="Arial, sans-serif">
+<text x="26" y="38" font-size="24" font-weight="700" fill="#f4f7ff">Which updates can the book use?</text>
+<text x="591" y="37" font-size="20" font-weight="400" fill="#b5c4d9">Illustrative sequence</text>
+<rect x="26" y="55" width="788" height="1" rx="3" fill="#2a3b50"/>
+<text x="26" y="99" font-size="21" font-weight="700" fill="#f4f7ff">Feed A</text>
+<rect x="158" y="72" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="189" y="99" font-size="19" font-weight="700" fill="#b4a1ff">101</text>
+<rect x="269" y="72" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="300" y="99" font-size="19" font-weight="700" fill="#b4a1ff">102</text>
+<rect x="380" y="72" width="99" height="40" rx="7" fill="#1c293c"/>
+<text x="419" y="99" font-size="19" font-weight="700" fill="#b5c4d9">—</text>
+<rect x="491" y="72" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="522" y="99" font-size="19" font-weight="700" fill="#b4a1ff">104</text>
+<rect x="602" y="72" width="99" height="40" rx="7" fill="#1c293c"/>
+<text x="641" y="99" font-size="19" font-weight="700" fill="#b5c4d9">—</text>
+<rect x="713" y="72" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="744" y="99" font-size="19" font-weight="700" fill="#b4a1ff">106</text>
+<text x="26" y="156" font-size="21" font-weight="700" fill="#f4f7ff">Feed B</text>
+<rect x="158" y="129" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="189" y="156" font-size="19" font-weight="700" fill="#b4a1ff">101</text>
+<rect x="269" y="129" width="99" height="40" rx="7" fill="#1c293c"/>
+<text x="308" y="156" font-size="19" font-weight="700" fill="#b5c4d9">—</text>
+<rect x="380" y="129" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="411" y="156" font-size="19" font-weight="700" fill="#b4a1ff">103</text>
+<rect x="491" y="129" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="522" y="156" font-size="19" font-weight="700" fill="#b4a1ff">104</text>
+<rect x="602" y="129" width="99" height="40" rx="7" fill="#1c293c"/>
+<text x="641" y="156" font-size="19" font-weight="700" fill="#b5c4d9">—</text>
+<rect x="713" y="129" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="744" y="156" font-size="19" font-weight="700" fill="#b4a1ff">106</text>
+<text x="26" y="223" font-size="21" font-weight="700" fill="#f4f7ff">Book</text>
+<rect x="158" y="196" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="189" y="223" font-size="19" font-weight="700" fill="#55e3c1">101</text>
+<rect x="269" y="196" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="300" y="223" font-size="19" font-weight="700" fill="#55e3c1">102</text>
+<rect x="380" y="196" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="411" y="223" font-size="19" font-weight="700" fill="#55e3c1">103</text>
+<rect x="491" y="196" width="99" height="40" rx="7" fill="#2a3b50"/>
+<text x="522" y="223" font-size="19" font-weight="700" fill="#55e3c1">104</text>
+<rect x="602" y="196" width="99" height="40" rx="7" fill="#1c293c"/>
+<text x="625" y="223" font-size="19" font-weight="700" fill="#fda879">STOP</text>
+<rect x="713" y="196" width="99" height="40" rx="7" fill="#1c293c"/>
+<text x="736" y="223" font-size="19" font-weight="700" fill="#b5c4d9">Hold</text>
+<rect x="26" y="182" width="788" height="1" rx="3" fill="#2a3b50"/>
+<text x="26" y="270" font-size="19" font-weight="700" fill="#55e3c1">102 from A</text>
+<text x="204" y="270" font-size="19" font-weight="700" fill="#55e3c1">103 from B</text>
+<text x="379" y="270" font-size="19" font-weight="700" fill="#55e3c1">104 once</text>
+<text x="548" y="270" font-size="19" font-weight="700" fill="#fda879">105 missing on both</text>
+</g></svg>
