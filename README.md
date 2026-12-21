@@ -1,33 +1,44 @@
 # Will Lucas
 
-I build **trading systems, AI agent tools and music software** in Rust and TypeScript. I’m based in the UK and open to engineering roles in applied AI, developer tools and real-time systems.
+I’m a software engineer, co-founder of MYMO and founder of [Omni Terminal](https://omniterminal.app/). I started automating trades with my own capital in 2018. Since then I’ve built options market makers, market data infrastructure and tools for AI agents. Now I’m taking that engineering experience into the studio.
 
-[Omni Terminal](https://omniterminal.app/) · [Pressure One](https://github.com/InTheta/suhina-daw/tree/pressure) · [Ohnode ACM](https://github.com/InTheta/agent-capability-middleware) · [Research](https://omniterminal.substack.com/)
+**UK · Rust, Python and TypeScript · Open to roles in trading systems, data infrastructure and applied AI**
+
+[Omni SDKs](https://github.com/InTheta/omni-universe-sdks) · [MUJS for Claude](https://mujs.wildoakdigital.uk/connect) · [Pressure One](https://github.com/InTheta/suhina-daw/tree/pressure) · [Options research](https://omniterminal.substack.com/)
 
 ![Market ticks, a drum break and an agent approval path](./assets/signals.svg)
 
-### Omni Terminal · Market data and execution
+## HFT and options market making
 
-Two markets can share a ticker. When a trader restores a workspace, the chart, order book and order ticket all need to agree on which one they’re looking at. I carry the market’s full identity from the SvelteKit interface through the Rust backend and market data feeds.
+At MYMO I built our Kyan SDK and live options market maker. An order can still fill while a cancellation is in flight, so the maker had to account for that risk when sizing a hedge.
 
-[Open the terminal](https://omniterminal.app/terminal) · [Stream five BTC trades in TypeScript](https://github.com/InTheta/omni-universe-sdks/blob/main/packages/typescript/examples/ws-market.ts) · [Trading agent examples](https://github.com/InTheta/omni-universe-sdks/tree/main/packages/typescript/examples/agents)
+For Deribit, I built a Rust order book handler that combines two multicast feeds so one can fill gaps in the other. In a two-minute live comparison at Equinix LD4, the recorder counted **11 book resets with both feeds versus 89 on feed B alone**.
 
-### Pressure One · Music production in Rust
+## Omni Universe
 
-As a DJ and producer, I want to hear what a suggested mix change does while the track is playing. In my fork of Suhina, I built a mixer panel that lets you switch between the original and a preview, then discard the changes or apply them in one undoable step. Edit the project and the old analysis expires.
+- **[Omni Terminal](https://omniterminal.app/terminal)** connects a SvelteKit trading interface to Rust services. When two markets share a ticker, I carry the venue and instrument together so a restored chart and order ticket still agree. [Stream BTC trades with the SDK](https://github.com/InTheta/omni-universe-sdks/blob/main/packages/typescript/examples/ws-market.ts)
+- **Market data warehouse** brings recent Hyperliquid data and archived Parquet files together through ClickHouse. I checked **501 days of candles** against the archive manifests and tested queries across the boundary for missing or duplicated bars.
+- **Ohnode** gives developers access to order books without running a node. In two controlled failover tests, the client kept its subscription and resumed from a fresh snapshot on the standby server in about a second.
 
-[See the mixer code](https://github.com/InTheta/suhina-daw/blob/pressure/crates/ui/src/app/pressure.rs) · [Review and playback design](https://github.com/InTheta/suhina-daw/blob/pressure/docs/spec/pressure.md) · [Drag Suno audio onto a track](https://github.com/InTheta/suhina-daw/commit/8e34496f)
+## AI agents and products
 
-### Ohnode ACM · Permissions for AI agents
+**[Mega Ultimate Job Search](https://mujs.wildoakdigital.uk/) (MUJS)** grew out of my own job search. I built an [MCP connector for Claude](https://mujs.wildoakdigital.uk/connect) that searches employer listings, merges duplicate adverts and flags gaps in coverage. Public search is free. My application history stays private.
 
-How do you let an agent buy one market-risk report without handing it a wallet key? I built a gateway that checks the requested resource against a human approval, handles the x402 payment and returns an auditable receipt. The payment flow runs on Base Sepolia testnet.
+**[Ohnode ACM](https://github.com/InTheta/agent-capability-middleware)** lets a person authorise an agent to buy one specific API resource without giving it a wallet key. The gateway returns a receipt. Payments run on Base Sepolia testnet. [Try the local MCP demo](https://github.com/InTheta/agent-capability-middleware/blob/main/docs/mcp-stdio.md)
 
-[Try the local MCP demo with a mock receipt](https://github.com/InTheta/agent-capability-middleware/blob/main/docs/mcp-stdio.md) · [Explore the SDK](https://github.com/InTheta/agent-capability-middleware)
+**Weekaway** is a private group travel planner. A cheaper flight can land after the car hire desk closes. I built a shared pricing model so the phone app and AI assistant can compare the whole trip, including the cost of a late arrival.
 
-## Engineering notes
+## Pressure One · From trading systems to music
 
-- **Why did a daily candle land in 1970?** The Interactive Brokers decoder treated a calendar date as Unix seconds. I fixed the Rust parser, added a regression test and checked live daily bars through IB Gateway. [Merged upstream in rust-ibapi](https://github.com/wboayue/rust-ibapi/pull/625)
-- **What survives an interrupted coding session?** In my [T3 Code fork](https://github.com/InTheta/t3code/commit/105fd3ddd16f5a90df5a6527c6dccd38b89c3349), I adapted [steve-cooks’ retry work](https://github.com/pingdotgg/t3code/pull/56042) to keep unsent requests available on resume. In [Symphony](https://github.com/InTheta/symphony/commit/46b7b9120beb648b78629fa75bab02a516e1c189), I added a per-issue token ledger that survives restarts.
-- **What can an options simulator accidentally teach a model?** I wrote about [constraining an RL policy to feasible trades](https://omniterminal.substack.com/p/building-an-options-rl-trading-system) and [training a neural pricer with point-in-time data](https://omniterminal.substack.com/p/replacing-iv-interpolation-with-a).
+I’ve spent over a decade DJing and producing music. In trading, a quote goes stale when the book changes. In the studio, a mix suggestion goes stale the moment I move a fader.
 
-More upstream work · [DefiLlama’s Omni adapter](https://github.com/DefiLlama/dimension-adapters/pull/7627) · [Deribit options](https://github.com/psollberger/DeriSock/pull/27) · [Combo parsing](https://github.com/psollberger/DeriSock/pull/44)
+I brought that idea into my Rust fork of Suhina. Pressure invalidates old analysis when the project changes. You can audition a new mix against the original during playback, then discard the changes or apply them in one undoable step.
+
+[Read the mixer code](https://github.com/InTheta/suhina-daw/blob/pressure/crates/ui/src/app/pressure.rs) · [Explore the playback design](https://github.com/InTheta/suhina-daw/blob/pressure/docs/spec/pressure.md) · [Drag Suno audio onto a track](https://github.com/InTheta/suhina-daw/commit/8e34496f)
+
+## Options research
+
+- [Reinforcement learning](https://omniterminal.substack.com/p/building-an-options-rl-trading-system) — How I constrained an options simulator so the policy could only choose feasible trades.
+- [Neural networks for options pricing](https://omniterminal.substack.com/p/replacing-iv-interpolation-with-a) — How I used point-in-time data to train a network to estimate implied volatility in batches for historical portfolios.
+
+**Selected contributions** · [Interactive Brokers date decoding in Rust](https://github.com/wboayue/rust-ibapi/pull/625) · [DefiLlama’s Omni adapter](https://github.com/DefiLlama/dimension-adapters/pull/7627) · [Codex session recovery in my T3 fork](https://github.com/InTheta/t3code/commit/105fd3ddd16f5a90df5a6527c6dccd38b89c3349)
