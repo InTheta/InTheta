@@ -6,7 +6,7 @@ I’m the founder of [Omni Terminal](https://omniterminal.app/terminal) and co-f
 
 **UK · Open to roles in trading systems, data infrastructure and applied AI**
 
-[Trading](#hft-and-options-market-making) · [Portfolio research](#portfolio-construction-and-statistical-arbitrage) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Music](#pressure-one--from-trading-systems-to-music) · [Options](#options-research) · [Open source](#merged-upstream)
+[Trading](#hft-and-options-market-making) · [Portfolio research](#portfolio-construction-and-statistical-arbitrage) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Music](#pressure-studio--an-agentic-daw-in-rust) · [Options](#options-research) · [Open source](#merged-upstream)
 
 ## [Rust vs Rattle](https://github.com/InTheta/hyperliquid-rattle) · Which is faster on Hyperliquid?
 
@@ -110,13 +110,20 @@ I built different ways to use the same market data. Traders can compare a live o
 
 **Weekaway** is a private group travel planner. A cheap flight can land after the car hire desk closes. I built one Python pricing model for the phone app and AI assistant so both show how a later arrival affects the whole group’s budget.
 
-## [Pressure One](https://github.com/InTheta/suhina-daw/tree/pressure) · From trading systems to music
+## [Pressure Studio](https://github.com/InTheta/suhina-daw/tree/pressure) · An agentic DAW in Rust
 
-After more than a decade DJing and producing music, I’m bringing my trading systems experience into the studio. A quote goes stale when the book changes. A mix suggestion goes stale when I move a fader. My Rust fork of Suhina lets me audition a change during playback and checks the fader position again before applying it.
+I’m building **Pressure Studio**, a digital audio workstation where AI agents can mix and master music alongside me. It’s a native Rust fork of [Suhina](https://github.com/suhina-daw/suhina-daw) with an **Ableton Live**–style workflow for launching clips and arranging tracks.
 
-![Example drum track at the same playback position, original versus a 2 dB quieter preview. Apply creates one undo step, discard keeps the original, and editing the project invalidates the analysis.](./assets/pressure-preview.svg)
+> “Bring the bass down 1.4 dB, push the drums up 0.7 dB and leave the other tracks alone.”
 
-[Read the Rust checks](https://github.com/InTheta/suhina-daw/blob/8e34496fc2c73d687bee5a4a7c2e01ec1ea1bccd/crates/ui/src/app/pressure.rs#L628-L657) · [Explore A/B playback](https://github.com/InTheta/suhina-daw/blob/pressure/docs/spec/pressure.md) · [Drag Suno audio onto a track](https://github.com/InTheta/suhina-daw/commit/8e34496f)
+After more than a decade of DJing and producing, I wanted to make changes like this without breaking the flow of a session. I can ask **Codex or Claude Code** while the track plays. Through MCP, the agent reads the open session, moves the faders and checks the result. I can hear the changes as they happen and undo them in the DAW.
+
+![Pressure Studio mix session with 12 Suno stems. Codex lowered bass and raised drums. Claude Code raised vocals and synth and lowered percussion.](./assets/pressure-studio-mix.svg)
+
+- **Generation and arrangement.** I can import Suno stems as separate tracks aligned at bar one, or prompt Google Lyria 4 through OpenRouter to generate new audio.
+- **Agent-assisted mastering.** An agent can build and adjust a mastering chain using the built-in EQ, stereo width, multiband compression and limiter. On the same 12-stem mix, I compared Pressure’s limiter with Ozone 11 Maximizer by matching both versions to −12 LUFS for listening.
+
+[Explore the Studio workspaces](https://github.com/InTheta/suhina-daw/blob/pressure/docs/spec/pressure.md#native-studio-mode) · [See the MCP controls](https://github.com/InTheta/suhina-daw/blob/pressure/pressure-runtime/src/agents.rs) · [Explore audio generation](https://github.com/InTheta/suhina-daw/blob/pressure/pressure-runtime/src/library.rs)
 
 ## Options research
 

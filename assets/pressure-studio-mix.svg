@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+<title id="title">Pressure Studio · Five fader moves in a 12-stem mix</title>
+<desc id="desc">All 12 faders started at minus five dB. Seven stayed there. The bars show changes in dB from the starting point.</desc>
+<rect width="900" height="310" rx="16" fill="#101825"/>
+<g font-family="Arial, sans-serif" fill="#f1f5fb">
+<text x="26" y="38" font-size="24" font-weight="bold">Pressure Studio</text>
+<text x="874" y="37" font-size="17" text-anchor="end" fill="#bbcadc">12 Suno stems  ·  135 BPM  ·  5 fader moves</text>
+<path d="M26 56H874" stroke="#394659"/>
+<g font-size="14" font-weight="bold" fill="#a8bbd1" letter-spacing="1">
+<text x="26" y="83">TRACK</text><text x="181" y="83">AGENT</text><text x="510" y="83" text-anchor="middle">CHANGE FROM −5 dB</text><text x="870" y="83" text-anchor="end">FINAL LEVEL</text></g>
+<g font-size="18">
+<text x="26" y="118">Bass</text><text x="181" y="118" fill="#72c9ff">Codex</text>
+<rect x="350" y="107" width="320" height="10" rx="5" fill="#2c394d"/>
+<rect x="364.4" y="107" width="145.6" height="10" rx="3" fill="#72c9ff"/>
+<path d="M510 102v20" stroke="#dbe5f2" stroke-width="2"/>
+<text x="743" y="118" text-anchor="end" fill="#72c9ff">−1.4</text><text x="870" y="118" text-anchor="end">−6.4 dB</text></g>
+<g font-size="18">
+<text x="26" y="158">Drums</text><text x="181" y="158" fill="#72c9ff">Codex</text>
+<rect x="350" y="147" width="320" height="10" rx="5" fill="#2c394d"/>
+<rect x="510" y="147" width="72.8" height="10" rx="3" fill="#72c9ff"/>
+<path d="M510 142v20" stroke="#dbe5f2" stroke-width="2"/>
+<text x="743" y="158" text-anchor="end" fill="#72c9ff">+0.7</text><text x="870" y="158" text-anchor="end">−4.3 dB</text></g>
+<g font-size="18">
+<text x="26" y="198">Vocals</text><text x="181" y="198" fill="#ffba80">Claude Code</text>
+<rect x="350" y="187" width="320" height="10" rx="5" fill="#2c394d"/>
+<rect x="510" y="187" width="124.8" height="10" rx="3" fill="#ffba80"/>
+<path d="M510 182v20" stroke="#dbe5f2" stroke-width="2"/>
+<text x="743" y="198" text-anchor="end" fill="#ffba80">+1.2</text><text x="870" y="198" text-anchor="end">−3.8 dB</text></g>
+<g font-size="18">
+<text x="26" y="238">Synth</text><text x="181" y="238" fill="#ffba80">Claude Code</text>
+<rect x="350" y="227" width="320" height="10" rx="5" fill="#2c394d"/>
+<rect x="510" y="227" width="52" height="10" rx="3" fill="#ffba80"/>
+<path d="M510 222v20" stroke="#dbe5f2" stroke-width="2"/>
+<text x="743" y="238" text-anchor="end" fill="#ffba80">+0.5</text><text x="870" y="238" text-anchor="end">−4.5 dB</text></g>
+<g font-size="18">
+<text x="26" y="278">Percussion</text><text x="181" y="278" fill="#ffba80">Claude Code</text>
+<rect x="350" y="267" width="320" height="10" rx="5" fill="#2c394d"/>
+<rect x="447.6" y="267" width="62.4" height="10" rx="3" fill="#ffba80"/>
+<path d="M510 262v20" stroke="#dbe5f2" stroke-width="2"/>
+<text x="743" y="278" text-anchor="end" fill="#ffba80">−0.6</text><text x="870" y="278" text-anchor="end">−5.6 dB</text></g>
+</g></svg>
