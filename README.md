@@ -8,15 +8,23 @@ I’m the founder of [Omni Terminal](https://omniterminal.app/terminal) and co-f
 
 [Trading](#hft-and-options-market-making) · [Portfolio research](#portfolio-construction-and-statistical-arbitrage) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Music](#pressure-one--from-trading-systems-to-music) · [Options](#options-research) · [Open source](#merged-upstream)
 
-## [Hyperliquid Rattle](https://github.com/InTheta/hyperliquid-rattle) · Who gets the next fill?
+## [Rust vs Rattle](https://github.com/InTheta/hyperliquid-rattle) · Which is faster on Hyperliquid?
+
+I wanted to see if I could prove a fill calculation correct in Anthropic’s Rattle and still keep up with Rust. I ran the same algorithm in both languages over **12,234 historical BTC order book changes**.
+
+**Rattle took 19% less time** when I saved just the opening and closing snapshots. When I saved the book after every block, **Rust took 17% less time** and won all 15 runs.
+
+[![Median offline replay time. Two snapshots took 13.44 ms in Rattle and 16.59 ms in Rust. All 314 took 125.44 ms in Rattle and 104.01 ms in Rust.](https://raw.githubusercontent.com/InTheta/hyperliquid-rattle/acadcc3536c66f453abd5785ae867eda1f3d6f91/docs/charts/btc-replay.png)](https://github.com/InTheta/hyperliquid-rattle/blob/main/docs/BENCHMARKS.md)
+
+The [proof](https://github.com/InTheta/hyperliquid-rattle/blob/main/VERIFICATION.md) covers one rule. A fill takes the smaller of the maker and taker quantities. In a separate replay, the checked Rattle build matched my Rust reference across [**141,337 consecutive BTC block transitions**](https://github.com/InTheta/hyperliquid-rattle/blob/main/VERIFICATION.md#historical-validation).
+
+### Who gets the next fill?
 
 My replay engine reconstructs individual orders (L4) and totals at each price (L2). In this example, order 4 belongs ahead of order 2. Put it at the back and the wrong order gets filled, even though every price and total still matches.
 
 [![Synthetic example at price 99. A sale of 1.5 fills order 1 and then 0.5 of order 4. Appending order 4 incorrectly gives that half-unit to order 2.](./assets/queue.svg)](https://github.com/InTheta/InTheta/blob/main/queue.ipynb)
 
 [Change the sell size in Colab](https://colab.research.google.com/github/InTheta/InTheta/blob/main/queue.ipynb) · [Rattle matching code](https://github.com/InTheta/hyperliquid-rattle/blob/3d88a8055cc182509018209cd43c0327ce3bfe3c/book.rt#L46-L89) · [Independent Python model](https://github.com/InTheta/hyperliquid-rattle/blob/main/model.py)
-
-On a historical BTC recording, the checked Rattle build matched my Rust reference across [**141,337 consecutive block transitions**](https://github.com/InTheta/hyperliquid-rattle/blob/main/VERIFICATION.md#historical-validation). In a smaller benchmark, reusing one output buffer [cut full snapshot replay time by **59–63%**](https://github.com/InTheta/hyperliquid-rattle/blob/main/docs/BENCHMARKS.md).
 
 ## Omni AI News
 
