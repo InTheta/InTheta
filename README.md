@@ -6,7 +6,7 @@ I’m the founder of [Omni Terminal](https://omniterminal.app/terminal) and co-f
 
 **UK · Open to roles in trading systems, data infrastructure and applied AI**
 
-[Pressure One Studio](#pressure-one-studio) · [Trading](#hft-and-options-market-making) · [Portfolio research](#portfolio-construction-and-statistical-arbitrage) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Options](#options-research) · [Open source](#merged-upstream)
+[Pressure One Studio](#pressure-one-studio) · [Weekaway](#weekaway) · [Trading](#hft-and-options-market-making) · [Portfolio research](#portfolio-construction-and-statistical-arbitrage) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Options](#options-research) · [Open source](#merged-upstream)
 
 ## [Pressure One Studio](https://github.com/InTheta/pressure-one-studio)
 
@@ -21,6 +21,18 @@ In the demo, Codex loads 12 separate tracks, drops the drums for two bars and re
 Codex and Claude Code use the Model Context Protocol (MCP) to read the open session and edit clips, fades and mixer settings. I can move a cut, adjust a fade or undo an edit in the same session. The studio also includes local stem separation and a mastering chain with EQ, multiband compression and a limiter.
 
 [Explore the Rust source](https://github.com/InTheta/pressure-one-studio) · [Try the Windows beta](https://github.com/InTheta/pressure-one-studio/releases/tag/pressure-one-v0.1.0-beta.2) · [Hear two more sessions](https://www.pressureone.app/#sessions)
+
+## Weekaway
+
+**Would you pay £998 more for flights to save £137 on a family ski trip?** In this sample search, the flights for Les Gets cost £355 for four people. Flights for Jahorina cost £1,353, but cheaper accommodation, transfers, lift passes, lessons and ski hire bring the estimated total down from £2,941.69 to £2,804.58.
+
+<p align="center">
+  <img src="./assets/weekaway-family.png" width="32%" alt="Weekaway family ski search for two adults and two children with a £3,500 budget">
+  <img src="./assets/weekaway-choices.png" width="32%" alt="Jahorina via Pale comes in £695.42 under budget, with four extra costs still to check">
+  <img src="./assets/weekaway-compare.png" width="32%" alt="Side-by-side resort comparison showing the cost of flights, rooms, transfers, passes, lessons and equipment hire">
+</p>
+
+I built Weekaway so families can compare the cost of the whole trip. The mobile app and AI assistant share one Python pricing model. The app flags costs still to check, like the daily ski bus from an off-mountain apartment. This private preview shows planning estimates only. It takes no bookings or payments.
 
 ## [Rust vs Rattle](https://github.com/InTheta/hyperliquid-rattle) · Which is faster on Hyperliquid?
 
@@ -121,8 +133,6 @@ I built different ways to use the same market data. Traders can compare a live o
 > [Try this search](https://mujs.wildoakdigital.uk/?query=Python&country=GB&require_country=true&work_mode=remote&days=7#results) or [ask Claude](https://mujs.wildoakdigital.uk/connect) to find remote Python jobs posted in the last seven days that explicitly list the UK. Show the evidence and link to the original advert.
 
 **[Ohnode ACM](https://github.com/InTheta/agent-capability-middleware)** lets a person approve one specific API purchase while the gateway keeps the wallet key. The agent gets a receipt. [Try the mock MCP demo](https://github.com/InTheta/agent-capability-middleware/blob/main/docs/mcp-stdio.md) or inspect the Base Sepolia testnet payment flow.
-
-**Weekaway** is a private group travel planner. A cheap flight can land after the car hire desk closes. I built one Python pricing model for the phone app and AI assistant so both show how a later arrival affects the whole group’s budget.
 
 ## Options research
 
