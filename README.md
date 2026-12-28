@@ -6,7 +6,21 @@ I’m the founder of [Omni Terminal](https://omniterminal.app/terminal) and co-f
 
 **UK · Open to roles in trading systems, data infrastructure and applied AI**
 
-[Trading](#hft-and-options-market-making) · [Portfolio research](#portfolio-construction-and-statistical-arbitrage) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Music](#pressure-studio--an-agentic-daw-in-rust) · [Options](#options-research) · [Open source](#merged-upstream)
+[Pressure One Studio](#pressure-one-studio) · [Trading](#hft-and-options-market-making) · [Portfolio research](#portfolio-construction-and-statistical-arbitrage) · [Omni Universe](#omni-universe) · [AI agents](#ai-agents-and-products) · [Options](#options-research) · [Open source](#merged-upstream)
+
+## [Pressure One Studio](https://github.com/InTheta/pressure-one-studio)
+
+After more than a decade of DJing and producing, I wanted to try an idea for a break while the track was still playing. So I’m building **Pressure One Studio**, an open-source digital audio workstation in Rust based on [Suhina](https://github.com/suhina-daw/suhina-daw).
+
+**[Watch Codex edit Sunshine Motel with sound · 1:34](https://www.pressureone.app/#deck)**
+
+[![Watch the Sunshine Motel demo. Codex cuts the drums and fades four vocal repeats on the timeline.](https://raw.githubusercontent.com/InTheta/pressure-one-studio/958b31e81f20e46cc336aae93cffb29a5b65218c/assets/pressure-one/session.gif)](https://www.pressureone.app/#deck)
+
+In the demo, Codex loads 12 separate tracks, drops the drums for two bars and repeats half a beat of the vocal four times, fading each repeat. **Listen at 0:49** for the break, then **at 1:15** for the mix and master at matched loudness. I recorded this in the first Windows beta, when it was called Pressure Studio.
+
+Codex and Claude Code use the Model Context Protocol (MCP) to read the open session and edit clips, fades and mixer settings. I can move a cut, adjust a fade or undo an edit in the same session. The studio also includes local stem separation and a mastering chain with EQ, multiband compression and a limiter.
+
+[Explore the Rust source](https://github.com/InTheta/pressure-one-studio) · [Try the Windows beta](https://github.com/InTheta/pressure-one-studio/releases/tag/pressure-one-v0.1.0-beta.2) · [Hear two more sessions](https://www.pressureone.app/#sessions)
 
 ## [Rust vs Rattle](https://github.com/InTheta/hyperliquid-rattle) · Which is faster on Hyperliquid?
 
@@ -109,21 +123,6 @@ I built different ways to use the same market data. Traders can compare a live o
 **[Ohnode ACM](https://github.com/InTheta/agent-capability-middleware)** lets a person approve one specific API purchase while the gateway keeps the wallet key. The agent gets a receipt. [Try the mock MCP demo](https://github.com/InTheta/agent-capability-middleware/blob/main/docs/mcp-stdio.md) or inspect the Base Sepolia testnet payment flow.
 
 **Weekaway** is a private group travel planner. A cheap flight can land after the car hire desk closes. I built one Python pricing model for the phone app and AI assistant so both show how a later arrival affects the whole group’s budget.
-
-## [Pressure Studio](https://github.com/InTheta/suhina-daw/tree/pressure) · An agentic DAW in Rust
-
-I’m building **Pressure Studio**, a digital audio workstation where AI agents can mix and master music alongside me. It’s a native Rust fork of [Suhina](https://github.com/suhina-daw/suhina-daw) with an **Ableton Live**–style workflow for launching clips and arranging tracks.
-
-> “Bring the bass down 1.4 dB, push the drums up 0.7 dB and leave the other tracks alone.”
-
-After more than a decade of DJing and producing, I wanted to make changes like this without breaking the flow of a session. I can ask **Codex or Claude Code** while the track plays. Through MCP, the agent reads the open session, moves the faders and checks the result. I can hear the changes as they happen and undo them in the DAW.
-
-![Pressure Studio mix session with 12 Suno stems. Codex lowered bass and raised drums. Claude Code raised vocals and synth and lowered percussion.](./assets/pressure-studio-mix.svg)
-
-- **Generation and arrangement.** I can import Suno stems as separate tracks aligned at bar one, or prompt Google Lyria 4 through OpenRouter to generate new audio.
-- **Agent-assisted mastering.** An agent can build and adjust a mastering chain using the built-in EQ, stereo width, multiband compression and limiter. On the same 12-stem mix, I compared Pressure’s limiter with Ozone 11 Maximizer by matching both versions to −12 LUFS for listening.
-
-[Explore the Studio workspaces](https://github.com/InTheta/suhina-daw/blob/pressure/docs/spec/pressure.md#native-studio-mode) · [See the MCP controls](https://github.com/InTheta/suhina-daw/blob/pressure/pressure-runtime/src/agents.rs) · [Explore audio generation](https://github.com/InTheta/suhina-daw/blob/pressure/pressure-runtime/src/library.rs)
 
 ## Options research
 
