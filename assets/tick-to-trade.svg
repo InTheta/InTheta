@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" font-family="Arial, sans-serif">
+<title>Rust tick-to-trade replay on localhost</title>
+<rect width="1000" height="330" rx="20" fill="#101c2c"/>
+<g fill="#f4f8ff">
+<text x="38" y="50" font-weight="700" font-size="30">Tick → signed orders</text>
+<text x="962" y="48" text-anchor="end" fill="#83dfcf" font-size="20">Rust  /  reqwest  /  90,000 synthetic ticks</text>
+<text x="38" y="86" font-size="21" fill="#c1cfe2">Decoded tick to final signed request received on localhost</text>
+<g font-size="22" font-weight="bold">
+<text x="38" y="155">Median</text><text x="38" y="222">p99</text>
+<rect x="145" y="133" width="263.25" height="26" rx="5" fill="#62deca"/>
+<rect x="145" y="200" width="421.5" height="26" rx="5" fill="#b4a2ff"/>
+<text x="425" y="155">351 µs</text><text x="583" y="222">562 µs</text>
+</g>
+<path d="M704 121v118M38 263H962" stroke="#34465c" stroke-width="2"/>
+<text x="833" y="171" text-anchor="middle" font-size="48" font-weight="700">1,997</text>
+<text x="833" y="203" text-anchor="middle" font-size="20" fill="#c1cfe2">median ticks / sec</text>
+<text x="833" y="231" text-anchor="middle" font-size="17" fill="#c1cfe2">includes final ACK</text>
+<text x="38" y="304" font-size="20" fill="#c1cfe2">16 options per tick   ·   25 signatures   ·   3 HTTP requests   ·   No exchange or fill latency</text>
+</g></svg>
